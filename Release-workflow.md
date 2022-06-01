@@ -1,0 +1,5 @@
+Once we start our first release, this will be version 0.2.0 ALPHA. This will go as follows.
+- Create a branch named 0.2.0-ALPHA that will then be deployed live.
+- If any hotfixes are needed, the developers will make a branch off of this named version. Deploying hotfixes will increase the version number to 0.2.1 etc.
+- We will then pick a batch of features that will be developed for the next release, in a new project in this github. Some bugfixes may be added into the project where needed (and not require hotfix), and some minor features may be added if they are easy to add or necessary for the goal. Everything else extra will be added to the backlog for future releases.
+- When this project is finished, all will be packaged up into the next version (0.3.0), fixed into a branch and deployed. Then the process repeats.
